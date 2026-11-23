@@ -1,7 +1,7 @@
 # Airtable Base Schema
 
 > Auto-generated schema documentation
-> Generated: 2026-11-16 19:24:19
+> Generated: 2026-11-23 20:59:17
 
 ---
 
@@ -77,7 +77,7 @@
 | All Day Event? | Checkbox |  |
 | Location | Singlelinetext |  |
 | Phone | Phonenumber |  |
-| Participants | Multiple Select (54 options) |  |
+| Participants | Multiple Select (80 options) |  |
 | Add to Google | Checkbox |  |
 | Since Created (seconds) | Formula |  |
 | Updated | Lastmodifiedtime |  |

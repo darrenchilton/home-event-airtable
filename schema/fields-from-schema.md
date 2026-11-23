@@ -1,6 +1,6 @@
 # Fields Reference (Auto-Generated)
 
-> Generated from Airtable schema on 2026-11-16 19:24:19
+> Generated from Airtable schema on 2026-11-23 20:59:17
 
 This document contains the actual schema from your Airtable base. Use this as the source of truth for updating your fields documentation.
 
@@ -546,7 +546,7 @@ SEARCH("https://", {fldZ202ma0JWEFr4h}) + 1)`
 ### Participants
 
 - **Field ID**: `fldv3PBQ3OI8QEkpQ`
-- **Type**: Multiple Select (54 options)
+- **Type**: Multiple Select (80 options)
 - **Options**:
   - darrenchilton@gmail.com (cyanLight2)
   - slavicany@gmail.com (blueLight2)
@@ -602,6 +602,32 @@ SEARCH("https://", {fldZ202ma0JWEFr4h}) + 1)`
   - M.Hauber67@gmail.com  (blueDark1)
   - carriesvips@gmail.com (blueLight2)
   - lillie@petpocketbook.com (cyanLight2)
+  - jfallon@insider.com (blueLight2)
+  - jfung@insider.com (cyanLight2)
+  - crawley35@gmail.com (tealLight2)
+  - kaylalibuda@gmail.com (greenLight2)
+  - pmoore@businessinsider.com (yellowLight2)
+  - ndebler@insider.com (orangeLight2)
+  - taralerman13@gmail.com (redLight2)
+  - aleks.kang@gmail.com (pinkLight2)
+  - lsmith@businessinsider.com (purpleLight2)
+  - kfogarty@insider.com (grayLight2)
+  - jaewooahn1011@gmail.com (blueLight1)
+  - kevin@kevadkins.com (cyanLight1)
+  - bvinter@insider.com (tealLight1)
+  - hoffman.chelsey@gmail.com (greenLight1)
+  - mkim@businessinsider.com (yellowLight1)
+  - mmannarino@businessinsider.com (orangeLight1)
+  - christophersteve.mcpherson@gmail.com (redLight1)
+  - mcoffelt@insider.com (pinkLight1)
+  - starrmdavid@gmail.com (purpleLight1)
+  - jsanchez@insider.com (grayLight1)
+  - jlindsay@insider.com (blueBright)
+  - pixelflex17@gmail.com (cyanBright)
+  - delanomsamuels@gmail.com (tealBright)
+  - santhony@insider.com (greenBright)
+  - volover1@gmail.com (yellowBright)
+  - opioza36@gmail.com (orangeBright)
 
 ### Perplexity URL
 
