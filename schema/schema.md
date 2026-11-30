@@ -1,7 +1,7 @@
 # Airtable Base Schema
 
 > Auto-generated schema documentation
-> Generated: 2026-11-23 20:59:17
+> Generated: 2026-11-30 22:09:36
 
 ---
 
